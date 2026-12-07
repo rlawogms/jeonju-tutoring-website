@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jeonjuwanju-tutoring.co.kr/sitemap.xml
+Sitemap: https://jeonju-tutoring.co.kr/sitemap.xml
